@@ -14,6 +14,13 @@ Potential dimensions include frame timing, multi-camera rendering, timeline seek
 
 This repository is an open research notebook. The aim is to make the development of a research paper traceable, from the first question to the eventual publication.
 
+### Two complementary outputs
+
+- **Living research journal (GitHub Pages):** A chronological, evolving record of the research as it happens, including questions, reading notes, hypotheses, design decisions, interactive explanations, development checks, failures, corrections and results when available. Entries retain their dates and provisional status; new evidence may change earlier interpretations. The website accompanies the research rather than replacing the final paper. Interactive demonstrations are clearly distinguished from experimental evidence.
+- **Final scientific paper:** A separate, coherent scholarly manuscript to be written at the end, after the research, experiments, analysis, literature verification and reproducibility checks are complete. The paper synthesizes verified evidence and appropriately qualified conclusions, rather than merely collecting journal entries. Submission and peer review are subsequent goals, not guaranteed outcomes.
+
+The journal is the ongoing process; the paper is the eventual research output. Neither the website nor its design should displace the scientific work.
+
 - Work in small, reviewable steps: one step, one question, one commit.
 - Record sources, research decisions, uncertainties, corrections and unsuccessful experiments.
 - Distinguish proposals and hypotheses from observations and verified results.
@@ -23,9 +30,9 @@ This repository is an open research notebook. The aim is to make the development
 
 ## Current status
 
-**2026-12-15 — Project initialization.** The research question is exploratory. No benchmark measurements have been collected, and no claim of scientific novelty has been established.
+**2026-12-16 — Exploratory research and P0 development.** Five preliminary source notes, two logged searches, an initial synthesis and a draft measurement contract are available. The pure JavaScript reference evaluator and oracle have undergone logical development checks; browser/graphics pilot measurements have not been collected. Scientific novelty remains unestablished. A static companion journal is prepared; live deployment has not been verified.
 
-**Next step:** Create the first dated research notebook entry, documenting the motivation, initial question and open uncertainties. Then begin reviewing individual scientific sources.
+**Next scientific step:** Verify the saved evaluator modules and connect them to a minimal Three.js scene under the P0 measurement contract. Continue prior-work searches and independent literature verification before making novelty or comparative claims.
 
 ## Publication goal
 
