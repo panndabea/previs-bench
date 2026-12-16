@@ -1,0 +1,5722 @@
+{
+  "manifest": {
+    "kind": "development-timing-dry-run",
+    "contract_version": "0.1",
+    "instrumentation_version": "0.1",
+    "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+    "session_id": "1",
+    "source_commit_claimed": null,
+    "source_commit_verified": false,
+    "started_at": "2026-12-16T11:44:19.812Z",
+    "timezone": "Europe/Berlin",
+    "browser_user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Safari/605.1.15",
+    "three_revision": "180",
+    "dependency": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+    "dependency_checksum": null,
+    "hardware_label": "MacBook Pro 2019",
+    "os_label": null,
+    "gpu": "Apple GPU",
+    "driver_version": null,
+    "refresh_rate_hz": null,
+    "renderer": {
+      "type": "WebGLRenderer",
+      "pixel_ratio": 1,
+      "drawing_buffer": [
+        960,
+        540
+      ],
+      "context_attributes": {
+        "alpha": true,
+        "antialias": false,
+        "depth": true,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "default",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": false,
+        "stencil": false
+      },
+      "shadows": false,
+      "tone_mapping": 0,
+      "output_color_space": "srgb"
+    },
+    "execution_order": [
+      "correctness",
+      "reset",
+      "continuous playback"
+    ],
+    "missing_metadata_reason": "Manual fields optional for development; deployed commit, dependency checksum, driver and refresh rate not verified.",
+    "ended_at": "2026-12-16T11:44:29.849Z",
+    "status": "completed",
+    "reason": null,
+    "visibility_focus_events": [
+      {
+        "kind": "start",
+        "performance_now_ms": 23271,
+        "visibility": "visible",
+        "focused": true
+      }
+    ]
+  },
+  "correctness": {
+    "cases": [
+      {
+        "history": "H01",
+        "targetMs": 0,
+        "expectedX": 0,
+        "observedX": 0,
+        "expectedIntensity": 0,
+        "observedIntensity": 0,
+        "pass": true,
+        "error": null
+      },
+      {
+        "history": "H02",
+        "targetMs": 0,
+        "expectedX": 0,
+        "observedX": 0,
+        "expectedIntensity": 0,
+        "observedIntensity": 0,
+        "pass": true,
+        "error": null
+      },
+      {
+        "history": "H03",
+        "targetMs": 0,
+        "expectedX": 0,
+        "observedX": 0,
+        "expectedIntensity": 0,
+        "observedIntensity": 0,
+        "pass": true,
+        "error": null
+      },
+      {
+        "history": "H04",
+        "targetMs": 0,
+        "expectedX": 0,
+        "observedX": 0,
+        "expectedIntensity": 0,
+        "observedIntensity": 0,
+        "pass": true,
+        "error": null
+      },
+      {
+        "history": "H01",
+        "targetMs": 4990,
+        "expectedX": 4.99,
+        "observedX": 4.99,
+        "expectedIntensity": 0,
+        "observedIntensity": 0,
+        "pass": true,
+        "error": null
+      },
+      {
+        "history": "H02",
+        "targetMs": 4990,
+        "expectedX": 4.99,
+        "observedX": 4.99,
+        "expectedIntensity": 0,
+        "observedIntensity": 0,
+        "pass": true,
+        "error": null
+      },
+      {
+        "history": "H03",
+        "targetMs": 4990,
+        "expectedX": 4.99,
+        "observedX": 4.99,
+        "expectedIntensity": 0,
+        "observedIntensity": 0,
+        "pass": true,
+        "error": null
+      },
+      {
+        "history": "H04",
+        "targetMs": 4990,
+        "expectedX": 4.99,
+        "observedX": 4.99,
+        "expectedIntensity": 0,
+        "observedIntensity": 0,
+        "pass": true,
+        "error": null
+      },
+      {
+        "history": "H01",
+        "targetMs": 5000,
+        "expectedX": 5,
+        "observedX": 5,
+        "expectedIntensity": 1,
+        "observedIntensity": 1,
+        "pass": true,
+        "error": null
+      },
+      {
+        "history": "H02",
+        "targetMs": 5000,
+        "expectedX": 5,
+        "observedX": 5,
+        "expectedIntensity": 1,
+        "observedIntensity": 1,
+        "pass": true,
+        "error": null
+      },
+      {
+        "history": "H03",
+        "targetMs": 5000,
+        "expectedX": 5,
+        "observedX": 5,
+        "expectedIntensity": 1,
+        "observedIntensity": 1,
+        "pass": true,
+        "error": null
+      },
+      {
+        "history": "H04",
+        "targetMs": 5000,
+        "expectedX": 5,
+        "observedX": 5,
+        "expectedIntensity": 1,
+        "observedIntensity": 1,
+        "pass": true,
+        "error": null
+      },
+      {
+        "history": "H01",
+        "targetMs": 5010,
+        "expectedX": 5.01,
+        "observedX": 5.01,
+        "expectedIntensity": 1,
+        "observedIntensity": 1,
+        "pass": true,
+        "error": null
+      },
+      {
+        "history": "H02",
+        "targetMs": 5010,
+        "expectedX": 5.01,
+        "observedX": 5.01,
+        "expectedIntensity": 1,
+        "observedIntensity": 1,
+        "pass": true,
+        "error": null
+      },
+      {
+        "history": "H03",
+        "targetMs": 5010,
+        "expectedX": 5.01,
+        "observedX": 5.01,
+        "expectedIntensity": 1,
+        "observedIntensity": 1,
+        "pass": true,
+        "error": null
+      },
+      {
+        "history": "H04",
+        "targetMs": 5010,
+        "expectedX": 5.01,
+        "observedX": 5.01,
+        "expectedIntensity": 1,
+        "observedIntensity": 1,
+        "pass": true,
+        "error": null
+      },
+      {
+        "history": "H01",
+        "targetMs": 10000,
+        "expectedX": 10,
+        "observedX": 10,
+        "expectedIntensity": 1,
+        "observedIntensity": 1,
+        "pass": true,
+        "error": null
+      },
+      {
+        "history": "H02",
+        "targetMs": 10000,
+        "expectedX": 10,
+        "observedX": 10,
+        "expectedIntensity": 1,
+        "observedIntensity": 1,
+        "pass": true,
+        "error": null
+      },
+      {
+        "history": "H03",
+        "targetMs": 10000,
+        "expectedX": 10,
+        "observedX": 10,
+        "expectedIntensity": 1,
+        "observedIntensity": 1,
+        "pass": true,
+        "error": null
+      },
+      {
+        "history": "H04",
+        "targetMs": 10000,
+        "expectedX": 10,
+        "observedX": 10,
+        "expectedIntensity": 1,
+        "observedIntensity": 1,
+        "pass": true,
+        "error": null
+      }
+    ],
+    "agreements": [
+      {
+        "targetMs": 0,
+        "pass": true
+      },
+      {
+        "targetMs": 4990,
+        "pass": true
+      },
+      {
+        "targetMs": 5000,
+        "pass": true
+      },
+      {
+        "targetMs": 5010,
+        "pass": true
+      },
+      {
+        "targetMs": 10000,
+        "pass": true
+      }
+    ],
+    "oraclePassed": 20,
+    "historyPassed": 5
+  },
+  "frames": [
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 0,
+      "callback_timestamp_ms": 23280,
+      "elapsed_ms": 0,
+      "logical_time_ms": 0,
+      "interval_ms": null,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 1,
+      "callback_timestamp_ms": 23314,
+      "elapsed_ms": 34,
+      "logical_time_ms": 34,
+      "interval_ms": 34,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 2,
+      "callback_timestamp_ms": 23326,
+      "elapsed_ms": 46,
+      "logical_time_ms": 46,
+      "interval_ms": 12,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 3,
+      "callback_timestamp_ms": 23342,
+      "elapsed_ms": 62,
+      "logical_time_ms": 62,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 4,
+      "callback_timestamp_ms": 23360,
+      "elapsed_ms": 80,
+      "logical_time_ms": 80,
+      "interval_ms": 18,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 5,
+      "callback_timestamp_ms": 23376,
+      "elapsed_ms": 96,
+      "logical_time_ms": 96,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 6,
+      "callback_timestamp_ms": 23393,
+      "elapsed_ms": 113,
+      "logical_time_ms": 113,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 7,
+      "callback_timestamp_ms": 23409,
+      "elapsed_ms": 129,
+      "logical_time_ms": 129,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 8,
+      "callback_timestamp_ms": 23426,
+      "elapsed_ms": 146,
+      "logical_time_ms": 146,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 9,
+      "callback_timestamp_ms": 23443,
+      "elapsed_ms": 163,
+      "logical_time_ms": 163,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 10,
+      "callback_timestamp_ms": 23460,
+      "elapsed_ms": 180,
+      "logical_time_ms": 180,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 11,
+      "callback_timestamp_ms": 23477,
+      "elapsed_ms": 197,
+      "logical_time_ms": 197,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 12,
+      "callback_timestamp_ms": 23493,
+      "elapsed_ms": 213,
+      "logical_time_ms": 213,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 13,
+      "callback_timestamp_ms": 23510,
+      "elapsed_ms": 230,
+      "logical_time_ms": 230,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 14,
+      "callback_timestamp_ms": 23527,
+      "elapsed_ms": 247,
+      "logical_time_ms": 247,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 15,
+      "callback_timestamp_ms": 23543,
+      "elapsed_ms": 263,
+      "logical_time_ms": 263,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 16,
+      "callback_timestamp_ms": 23560,
+      "elapsed_ms": 280,
+      "logical_time_ms": 280,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 17,
+      "callback_timestamp_ms": 23577,
+      "elapsed_ms": 297,
+      "logical_time_ms": 297,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 18,
+      "callback_timestamp_ms": 23593,
+      "elapsed_ms": 313,
+      "logical_time_ms": 313,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 19,
+      "callback_timestamp_ms": 23610,
+      "elapsed_ms": 330,
+      "logical_time_ms": 330,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 20,
+      "callback_timestamp_ms": 23626,
+      "elapsed_ms": 346,
+      "logical_time_ms": 346,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 21,
+      "callback_timestamp_ms": 23643,
+      "elapsed_ms": 363,
+      "logical_time_ms": 363,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 22,
+      "callback_timestamp_ms": 23660,
+      "elapsed_ms": 380,
+      "logical_time_ms": 380,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 23,
+      "callback_timestamp_ms": 23677,
+      "elapsed_ms": 397,
+      "logical_time_ms": 397,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 24,
+      "callback_timestamp_ms": 23693,
+      "elapsed_ms": 413,
+      "logical_time_ms": 413,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 25,
+      "callback_timestamp_ms": 23709,
+      "elapsed_ms": 429,
+      "logical_time_ms": 429,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 26,
+      "callback_timestamp_ms": 23727,
+      "elapsed_ms": 447,
+      "logical_time_ms": 447,
+      "interval_ms": 18,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 27,
+      "callback_timestamp_ms": 23743,
+      "elapsed_ms": 463,
+      "logical_time_ms": 463,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 28,
+      "callback_timestamp_ms": 23760,
+      "elapsed_ms": 480,
+      "logical_time_ms": 480,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 29,
+      "callback_timestamp_ms": 23777,
+      "elapsed_ms": 497,
+      "logical_time_ms": 497,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 30,
+      "callback_timestamp_ms": 23793,
+      "elapsed_ms": 513,
+      "logical_time_ms": 513,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 31,
+      "callback_timestamp_ms": 23809,
+      "elapsed_ms": 529,
+      "logical_time_ms": 529,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 32,
+      "callback_timestamp_ms": 23827,
+      "elapsed_ms": 547,
+      "logical_time_ms": 547,
+      "interval_ms": 18,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 33,
+      "callback_timestamp_ms": 23843,
+      "elapsed_ms": 563,
+      "logical_time_ms": 563,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 34,
+      "callback_timestamp_ms": 23860,
+      "elapsed_ms": 580,
+      "logical_time_ms": 580,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 35,
+      "callback_timestamp_ms": 23877,
+      "elapsed_ms": 597,
+      "logical_time_ms": 597,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 36,
+      "callback_timestamp_ms": 23893,
+      "elapsed_ms": 613,
+      "logical_time_ms": 613,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 37,
+      "callback_timestamp_ms": 23910,
+      "elapsed_ms": 630,
+      "logical_time_ms": 630,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 38,
+      "callback_timestamp_ms": 23927,
+      "elapsed_ms": 647,
+      "logical_time_ms": 647,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 39,
+      "callback_timestamp_ms": 23943,
+      "elapsed_ms": 663,
+      "logical_time_ms": 663,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 40,
+      "callback_timestamp_ms": 23960,
+      "elapsed_ms": 680,
+      "logical_time_ms": 680,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 41,
+      "callback_timestamp_ms": 23977,
+      "elapsed_ms": 697,
+      "logical_time_ms": 697,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 42,
+      "callback_timestamp_ms": 23993,
+      "elapsed_ms": 713,
+      "logical_time_ms": 713,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 43,
+      "callback_timestamp_ms": 24010,
+      "elapsed_ms": 730,
+      "logical_time_ms": 730,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 44,
+      "callback_timestamp_ms": 24026,
+      "elapsed_ms": 746,
+      "logical_time_ms": 746,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 45,
+      "callback_timestamp_ms": 24043,
+      "elapsed_ms": 763,
+      "logical_time_ms": 763,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 46,
+      "callback_timestamp_ms": 24060,
+      "elapsed_ms": 780,
+      "logical_time_ms": 780,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 47,
+      "callback_timestamp_ms": 24077,
+      "elapsed_ms": 797,
+      "logical_time_ms": 797,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 48,
+      "callback_timestamp_ms": 24093,
+      "elapsed_ms": 813,
+      "logical_time_ms": 813,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 49,
+      "callback_timestamp_ms": 24110,
+      "elapsed_ms": 830,
+      "logical_time_ms": 830,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 50,
+      "callback_timestamp_ms": 24127,
+      "elapsed_ms": 847,
+      "logical_time_ms": 847,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 51,
+      "callback_timestamp_ms": 24143,
+      "elapsed_ms": 863,
+      "logical_time_ms": 863,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 52,
+      "callback_timestamp_ms": 24160,
+      "elapsed_ms": 880,
+      "logical_time_ms": 880,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 53,
+      "callback_timestamp_ms": 24177,
+      "elapsed_ms": 897,
+      "logical_time_ms": 897,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 54,
+      "callback_timestamp_ms": 24193,
+      "elapsed_ms": 913,
+      "logical_time_ms": 913,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 55,
+      "callback_timestamp_ms": 24210,
+      "elapsed_ms": 930,
+      "logical_time_ms": 930,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 56,
+      "callback_timestamp_ms": 24227,
+      "elapsed_ms": 947,
+      "logical_time_ms": 947,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 57,
+      "callback_timestamp_ms": 24243,
+      "elapsed_ms": 963,
+      "logical_time_ms": 963,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 58,
+      "callback_timestamp_ms": 24260,
+      "elapsed_ms": 980,
+      "logical_time_ms": 980,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 59,
+      "callback_timestamp_ms": 24276,
+      "elapsed_ms": 996,
+      "logical_time_ms": 996,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 60,
+      "callback_timestamp_ms": 24293,
+      "elapsed_ms": 1013,
+      "logical_time_ms": 1013,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 61,
+      "callback_timestamp_ms": 24309,
+      "elapsed_ms": 1029,
+      "logical_time_ms": 1029,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 62,
+      "callback_timestamp_ms": 24327,
+      "elapsed_ms": 1047,
+      "logical_time_ms": 1047,
+      "interval_ms": 18,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 63,
+      "callback_timestamp_ms": 24343,
+      "elapsed_ms": 1063,
+      "logical_time_ms": 1063,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 64,
+      "callback_timestamp_ms": 24359,
+      "elapsed_ms": 1079,
+      "logical_time_ms": 1079,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 65,
+      "callback_timestamp_ms": 24376,
+      "elapsed_ms": 1096,
+      "logical_time_ms": 1096,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 66,
+      "callback_timestamp_ms": 24393,
+      "elapsed_ms": 1113,
+      "logical_time_ms": 1113,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 67,
+      "callback_timestamp_ms": 24410,
+      "elapsed_ms": 1130,
+      "logical_time_ms": 1130,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 68,
+      "callback_timestamp_ms": 24427,
+      "elapsed_ms": 1147,
+      "logical_time_ms": 1147,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 69,
+      "callback_timestamp_ms": 24443,
+      "elapsed_ms": 1163,
+      "logical_time_ms": 1163,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 70,
+      "callback_timestamp_ms": 24460,
+      "elapsed_ms": 1180,
+      "logical_time_ms": 1180,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 71,
+      "callback_timestamp_ms": 24477,
+      "elapsed_ms": 1197,
+      "logical_time_ms": 1197,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 72,
+      "callback_timestamp_ms": 24493,
+      "elapsed_ms": 1213,
+      "logical_time_ms": 1213,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 73,
+      "callback_timestamp_ms": 24510,
+      "elapsed_ms": 1230,
+      "logical_time_ms": 1230,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 74,
+      "callback_timestamp_ms": 24527,
+      "elapsed_ms": 1247,
+      "logical_time_ms": 1247,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 75,
+      "callback_timestamp_ms": 24543,
+      "elapsed_ms": 1263,
+      "logical_time_ms": 1263,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 76,
+      "callback_timestamp_ms": 24560,
+      "elapsed_ms": 1280,
+      "logical_time_ms": 1280,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 77,
+      "callback_timestamp_ms": 24577,
+      "elapsed_ms": 1297,
+      "logical_time_ms": 1297,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 78,
+      "callback_timestamp_ms": 24593,
+      "elapsed_ms": 1313,
+      "logical_time_ms": 1313,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 79,
+      "callback_timestamp_ms": 24610,
+      "elapsed_ms": 1330,
+      "logical_time_ms": 1330,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 80,
+      "callback_timestamp_ms": 24627,
+      "elapsed_ms": 1347,
+      "logical_time_ms": 1347,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 81,
+      "callback_timestamp_ms": 24643,
+      "elapsed_ms": 1363,
+      "logical_time_ms": 1363,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 82,
+      "callback_timestamp_ms": 24660,
+      "elapsed_ms": 1380,
+      "logical_time_ms": 1380,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 83,
+      "callback_timestamp_ms": 24677,
+      "elapsed_ms": 1397,
+      "logical_time_ms": 1397,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 84,
+      "callback_timestamp_ms": 24692,
+      "elapsed_ms": 1412,
+      "logical_time_ms": 1412,
+      "interval_ms": 15,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 85,
+      "callback_timestamp_ms": 24710,
+      "elapsed_ms": 1430,
+      "logical_time_ms": 1430,
+      "interval_ms": 18,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 86,
+      "callback_timestamp_ms": 24727,
+      "elapsed_ms": 1447,
+      "logical_time_ms": 1447,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 87,
+      "callback_timestamp_ms": 24743,
+      "elapsed_ms": 1463,
+      "logical_time_ms": 1463,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 88,
+      "callback_timestamp_ms": 24760,
+      "elapsed_ms": 1480,
+      "logical_time_ms": 1480,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 89,
+      "callback_timestamp_ms": 24776,
+      "elapsed_ms": 1496,
+      "logical_time_ms": 1496,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 90,
+      "callback_timestamp_ms": 24793,
+      "elapsed_ms": 1513,
+      "logical_time_ms": 1513,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 91,
+      "callback_timestamp_ms": 24810,
+      "elapsed_ms": 1530,
+      "logical_time_ms": 1530,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 92,
+      "callback_timestamp_ms": 24827,
+      "elapsed_ms": 1547,
+      "logical_time_ms": 1547,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 93,
+      "callback_timestamp_ms": 24843,
+      "elapsed_ms": 1563,
+      "logical_time_ms": 1563,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 94,
+      "callback_timestamp_ms": 24860,
+      "elapsed_ms": 1580,
+      "logical_time_ms": 1580,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 95,
+      "callback_timestamp_ms": 24876,
+      "elapsed_ms": 1596,
+      "logical_time_ms": 1596,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 96,
+      "callback_timestamp_ms": 24893,
+      "elapsed_ms": 1613,
+      "logical_time_ms": 1613,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 97,
+      "callback_timestamp_ms": 24909,
+      "elapsed_ms": 1629,
+      "logical_time_ms": 1629,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 98,
+      "callback_timestamp_ms": 24927,
+      "elapsed_ms": 1647,
+      "logical_time_ms": 1647,
+      "interval_ms": 18,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 99,
+      "callback_timestamp_ms": 24942,
+      "elapsed_ms": 1662,
+      "logical_time_ms": 1662,
+      "interval_ms": 15,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 100,
+      "callback_timestamp_ms": 24960,
+      "elapsed_ms": 1680,
+      "logical_time_ms": 1680,
+      "interval_ms": 18,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 101,
+      "callback_timestamp_ms": 24977,
+      "elapsed_ms": 1697,
+      "logical_time_ms": 1697,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 102,
+      "callback_timestamp_ms": 24993,
+      "elapsed_ms": 1713,
+      "logical_time_ms": 1713,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 103,
+      "callback_timestamp_ms": 25010,
+      "elapsed_ms": 1730,
+      "logical_time_ms": 1730,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 104,
+      "callback_timestamp_ms": 25027,
+      "elapsed_ms": 1747,
+      "logical_time_ms": 1747,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 105,
+      "callback_timestamp_ms": 25043,
+      "elapsed_ms": 1763,
+      "logical_time_ms": 1763,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 106,
+      "callback_timestamp_ms": 25060,
+      "elapsed_ms": 1780,
+      "logical_time_ms": 1780,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 107,
+      "callback_timestamp_ms": 25077,
+      "elapsed_ms": 1797,
+      "logical_time_ms": 1797,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 108,
+      "callback_timestamp_ms": 25093,
+      "elapsed_ms": 1813,
+      "logical_time_ms": 1813,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 109,
+      "callback_timestamp_ms": 25110,
+      "elapsed_ms": 1830,
+      "logical_time_ms": 1830,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 110,
+      "callback_timestamp_ms": 25127,
+      "elapsed_ms": 1847,
+      "logical_time_ms": 1847,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 111,
+      "callback_timestamp_ms": 25143,
+      "elapsed_ms": 1863,
+      "logical_time_ms": 1863,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 112,
+      "callback_timestamp_ms": 25160,
+      "elapsed_ms": 1880,
+      "logical_time_ms": 1880,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 113,
+      "callback_timestamp_ms": 25177,
+      "elapsed_ms": 1897,
+      "logical_time_ms": 1897,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 114,
+      "callback_timestamp_ms": 25193,
+      "elapsed_ms": 1913,
+      "logical_time_ms": 1913,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 115,
+      "callback_timestamp_ms": 25210,
+      "elapsed_ms": 1930,
+      "logical_time_ms": 1930,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 116,
+      "callback_timestamp_ms": 25227,
+      "elapsed_ms": 1947,
+      "logical_time_ms": 1947,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 117,
+      "callback_timestamp_ms": 25243,
+      "elapsed_ms": 1963,
+      "logical_time_ms": 1963,
+      "interval_ms": 16,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 118,
+      "callback_timestamp_ms": 25260,
+      "elapsed_ms": 1980,
+      "logical_time_ms": 1980,
+      "interval_ms": 17,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 119,
+      "callback_timestamp_ms": 25275,
+      "elapsed_ms": 1995,
+      "logical_time_ms": 1995,
+      "interval_ms": 15,
+      "phase": "early"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 120,
+      "callback_timestamp_ms": 25293,
+      "elapsed_ms": 2013,
+      "logical_time_ms": 2013,
+      "interval_ms": 18,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 121,
+      "callback_timestamp_ms": 25309,
+      "elapsed_ms": 2029,
+      "logical_time_ms": 2029,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 122,
+      "callback_timestamp_ms": 25327,
+      "elapsed_ms": 2047,
+      "logical_time_ms": 2047,
+      "interval_ms": 18,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 123,
+      "callback_timestamp_ms": 25343,
+      "elapsed_ms": 2063,
+      "logical_time_ms": 2063,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 124,
+      "callback_timestamp_ms": 25360,
+      "elapsed_ms": 2080,
+      "logical_time_ms": 2080,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 125,
+      "callback_timestamp_ms": 25377,
+      "elapsed_ms": 2097,
+      "logical_time_ms": 2097,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 126,
+      "callback_timestamp_ms": 25393,
+      "elapsed_ms": 2113,
+      "logical_time_ms": 2113,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 127,
+      "callback_timestamp_ms": 25410,
+      "elapsed_ms": 2130,
+      "logical_time_ms": 2130,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 128,
+      "callback_timestamp_ms": 25427,
+      "elapsed_ms": 2147,
+      "logical_time_ms": 2147,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 129,
+      "callback_timestamp_ms": 25443,
+      "elapsed_ms": 2163,
+      "logical_time_ms": 2163,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 130,
+      "callback_timestamp_ms": 25459,
+      "elapsed_ms": 2179,
+      "logical_time_ms": 2179,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 131,
+      "callback_timestamp_ms": 25477,
+      "elapsed_ms": 2197,
+      "logical_time_ms": 2197,
+      "interval_ms": 18,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 132,
+      "callback_timestamp_ms": 25493,
+      "elapsed_ms": 2213,
+      "logical_time_ms": 2213,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 133,
+      "callback_timestamp_ms": 25510,
+      "elapsed_ms": 2230,
+      "logical_time_ms": 2230,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 134,
+      "callback_timestamp_ms": 25527,
+      "elapsed_ms": 2247,
+      "logical_time_ms": 2247,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 135,
+      "callback_timestamp_ms": 25543,
+      "elapsed_ms": 2263,
+      "logical_time_ms": 2263,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 136,
+      "callback_timestamp_ms": 25560,
+      "elapsed_ms": 2280,
+      "logical_time_ms": 2280,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 137,
+      "callback_timestamp_ms": 25577,
+      "elapsed_ms": 2297,
+      "logical_time_ms": 2297,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 138,
+      "callback_timestamp_ms": 25592,
+      "elapsed_ms": 2312,
+      "logical_time_ms": 2312,
+      "interval_ms": 15,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 139,
+      "callback_timestamp_ms": 25610,
+      "elapsed_ms": 2330,
+      "logical_time_ms": 2330,
+      "interval_ms": 18,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 140,
+      "callback_timestamp_ms": 25627,
+      "elapsed_ms": 2347,
+      "logical_time_ms": 2347,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 141,
+      "callback_timestamp_ms": 25643,
+      "elapsed_ms": 2363,
+      "logical_time_ms": 2363,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 142,
+      "callback_timestamp_ms": 25660,
+      "elapsed_ms": 2380,
+      "logical_time_ms": 2380,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 143,
+      "callback_timestamp_ms": 25677,
+      "elapsed_ms": 2397,
+      "logical_time_ms": 2397,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 144,
+      "callback_timestamp_ms": 25693,
+      "elapsed_ms": 2413,
+      "logical_time_ms": 2413,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 145,
+      "callback_timestamp_ms": 25710,
+      "elapsed_ms": 2430,
+      "logical_time_ms": 2430,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 146,
+      "callback_timestamp_ms": 25727,
+      "elapsed_ms": 2447,
+      "logical_time_ms": 2447,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 147,
+      "callback_timestamp_ms": 25743,
+      "elapsed_ms": 2463,
+      "logical_time_ms": 2463,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 148,
+      "callback_timestamp_ms": 25760,
+      "elapsed_ms": 2480,
+      "logical_time_ms": 2480,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 149,
+      "callback_timestamp_ms": 25777,
+      "elapsed_ms": 2497,
+      "logical_time_ms": 2497,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 150,
+      "callback_timestamp_ms": 25793,
+      "elapsed_ms": 2513,
+      "logical_time_ms": 2513,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 151,
+      "callback_timestamp_ms": 25810,
+      "elapsed_ms": 2530,
+      "logical_time_ms": 2530,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 152,
+      "callback_timestamp_ms": 25827,
+      "elapsed_ms": 2547,
+      "logical_time_ms": 2547,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 153,
+      "callback_timestamp_ms": 25843,
+      "elapsed_ms": 2563,
+      "logical_time_ms": 2563,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 154,
+      "callback_timestamp_ms": 25860,
+      "elapsed_ms": 2580,
+      "logical_time_ms": 2580,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 155,
+      "callback_timestamp_ms": 25877,
+      "elapsed_ms": 2597,
+      "logical_time_ms": 2597,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 156,
+      "callback_timestamp_ms": 25893,
+      "elapsed_ms": 2613,
+      "logical_time_ms": 2613,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 157,
+      "callback_timestamp_ms": 25910,
+      "elapsed_ms": 2630,
+      "logical_time_ms": 2630,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 158,
+      "callback_timestamp_ms": 25926,
+      "elapsed_ms": 2646,
+      "logical_time_ms": 2646,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 159,
+      "callback_timestamp_ms": 25943,
+      "elapsed_ms": 2663,
+      "logical_time_ms": 2663,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 160,
+      "callback_timestamp_ms": 25960,
+      "elapsed_ms": 2680,
+      "logical_time_ms": 2680,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 161,
+      "callback_timestamp_ms": 25976,
+      "elapsed_ms": 2696,
+      "logical_time_ms": 2696,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 162,
+      "callback_timestamp_ms": 25993,
+      "elapsed_ms": 2713,
+      "logical_time_ms": 2713,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 163,
+      "callback_timestamp_ms": 26010,
+      "elapsed_ms": 2730,
+      "logical_time_ms": 2730,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 164,
+      "callback_timestamp_ms": 26027,
+      "elapsed_ms": 2747,
+      "logical_time_ms": 2747,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 165,
+      "callback_timestamp_ms": 26043,
+      "elapsed_ms": 2763,
+      "logical_time_ms": 2763,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 166,
+      "callback_timestamp_ms": 26059,
+      "elapsed_ms": 2779,
+      "logical_time_ms": 2779,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 167,
+      "callback_timestamp_ms": 26077,
+      "elapsed_ms": 2797,
+      "logical_time_ms": 2797,
+      "interval_ms": 18,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 168,
+      "callback_timestamp_ms": 26093,
+      "elapsed_ms": 2813,
+      "logical_time_ms": 2813,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 169,
+      "callback_timestamp_ms": 26109,
+      "elapsed_ms": 2829,
+      "logical_time_ms": 2829,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 170,
+      "callback_timestamp_ms": 26127,
+      "elapsed_ms": 2847,
+      "logical_time_ms": 2847,
+      "interval_ms": 18,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 171,
+      "callback_timestamp_ms": 26143,
+      "elapsed_ms": 2863,
+      "logical_time_ms": 2863,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 172,
+      "callback_timestamp_ms": 26160,
+      "elapsed_ms": 2880,
+      "logical_time_ms": 2880,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 173,
+      "callback_timestamp_ms": 26176,
+      "elapsed_ms": 2896,
+      "logical_time_ms": 2896,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 174,
+      "callback_timestamp_ms": 26193,
+      "elapsed_ms": 2913,
+      "logical_time_ms": 2913,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 175,
+      "callback_timestamp_ms": 26210,
+      "elapsed_ms": 2930,
+      "logical_time_ms": 2930,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 176,
+      "callback_timestamp_ms": 26227,
+      "elapsed_ms": 2947,
+      "logical_time_ms": 2947,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 177,
+      "callback_timestamp_ms": 26243,
+      "elapsed_ms": 2963,
+      "logical_time_ms": 2963,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 178,
+      "callback_timestamp_ms": 26260,
+      "elapsed_ms": 2980,
+      "logical_time_ms": 2980,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 179,
+      "callback_timestamp_ms": 26276,
+      "elapsed_ms": 2996,
+      "logical_time_ms": 2996,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 180,
+      "callback_timestamp_ms": 26293,
+      "elapsed_ms": 3013,
+      "logical_time_ms": 3013,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 181,
+      "callback_timestamp_ms": 26310,
+      "elapsed_ms": 3030,
+      "logical_time_ms": 3030,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 182,
+      "callback_timestamp_ms": 26327,
+      "elapsed_ms": 3047,
+      "logical_time_ms": 3047,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 183,
+      "callback_timestamp_ms": 26343,
+      "elapsed_ms": 3063,
+      "logical_time_ms": 3063,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 184,
+      "callback_timestamp_ms": 26360,
+      "elapsed_ms": 3080,
+      "logical_time_ms": 3080,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 185,
+      "callback_timestamp_ms": 26377,
+      "elapsed_ms": 3097,
+      "logical_time_ms": 3097,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 186,
+      "callback_timestamp_ms": 26393,
+      "elapsed_ms": 3113,
+      "logical_time_ms": 3113,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 187,
+      "callback_timestamp_ms": 26410,
+      "elapsed_ms": 3130,
+      "logical_time_ms": 3130,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 188,
+      "callback_timestamp_ms": 26425,
+      "elapsed_ms": 3145,
+      "logical_time_ms": 3145,
+      "interval_ms": 15,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 189,
+      "callback_timestamp_ms": 26443,
+      "elapsed_ms": 3163,
+      "logical_time_ms": 3163,
+      "interval_ms": 18,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 190,
+      "callback_timestamp_ms": 26460,
+      "elapsed_ms": 3180,
+      "logical_time_ms": 3180,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 191,
+      "callback_timestamp_ms": 26477,
+      "elapsed_ms": 3197,
+      "logical_time_ms": 3197,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 192,
+      "callback_timestamp_ms": 26493,
+      "elapsed_ms": 3213,
+      "logical_time_ms": 3213,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 193,
+      "callback_timestamp_ms": 26510,
+      "elapsed_ms": 3230,
+      "logical_time_ms": 3230,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 194,
+      "callback_timestamp_ms": 26527,
+      "elapsed_ms": 3247,
+      "logical_time_ms": 3247,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 195,
+      "callback_timestamp_ms": 26543,
+      "elapsed_ms": 3263,
+      "logical_time_ms": 3263,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 196,
+      "callback_timestamp_ms": 26560,
+      "elapsed_ms": 3280,
+      "logical_time_ms": 3280,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 197,
+      "callback_timestamp_ms": 26577,
+      "elapsed_ms": 3297,
+      "logical_time_ms": 3297,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 198,
+      "callback_timestamp_ms": 26593,
+      "elapsed_ms": 3313,
+      "logical_time_ms": 3313,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 199,
+      "callback_timestamp_ms": 26609,
+      "elapsed_ms": 3329,
+      "logical_time_ms": 3329,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 200,
+      "callback_timestamp_ms": 26626,
+      "elapsed_ms": 3346,
+      "logical_time_ms": 3346,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 201,
+      "callback_timestamp_ms": 26643,
+      "elapsed_ms": 3363,
+      "logical_time_ms": 3363,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 202,
+      "callback_timestamp_ms": 26660,
+      "elapsed_ms": 3380,
+      "logical_time_ms": 3380,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 203,
+      "callback_timestamp_ms": 26677,
+      "elapsed_ms": 3397,
+      "logical_time_ms": 3397,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 204,
+      "callback_timestamp_ms": 26693,
+      "elapsed_ms": 3413,
+      "logical_time_ms": 3413,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 205,
+      "callback_timestamp_ms": 26710,
+      "elapsed_ms": 3430,
+      "logical_time_ms": 3430,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 206,
+      "callback_timestamp_ms": 26727,
+      "elapsed_ms": 3447,
+      "logical_time_ms": 3447,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 207,
+      "callback_timestamp_ms": 26743,
+      "elapsed_ms": 3463,
+      "logical_time_ms": 3463,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 208,
+      "callback_timestamp_ms": 26760,
+      "elapsed_ms": 3480,
+      "logical_time_ms": 3480,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 209,
+      "callback_timestamp_ms": 26777,
+      "elapsed_ms": 3497,
+      "logical_time_ms": 3497,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 210,
+      "callback_timestamp_ms": 26793,
+      "elapsed_ms": 3513,
+      "logical_time_ms": 3513,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 211,
+      "callback_timestamp_ms": 26809,
+      "elapsed_ms": 3529,
+      "logical_time_ms": 3529,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 212,
+      "callback_timestamp_ms": 26827,
+      "elapsed_ms": 3547,
+      "logical_time_ms": 3547,
+      "interval_ms": 18,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 213,
+      "callback_timestamp_ms": 26843,
+      "elapsed_ms": 3563,
+      "logical_time_ms": 3563,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 214,
+      "callback_timestamp_ms": 26860,
+      "elapsed_ms": 3580,
+      "logical_time_ms": 3580,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 215,
+      "callback_timestamp_ms": 26877,
+      "elapsed_ms": 3597,
+      "logical_time_ms": 3597,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 216,
+      "callback_timestamp_ms": 26893,
+      "elapsed_ms": 3613,
+      "logical_time_ms": 3613,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 217,
+      "callback_timestamp_ms": 26910,
+      "elapsed_ms": 3630,
+      "logical_time_ms": 3630,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 218,
+      "callback_timestamp_ms": 26927,
+      "elapsed_ms": 3647,
+      "logical_time_ms": 3647,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 219,
+      "callback_timestamp_ms": 26943,
+      "elapsed_ms": 3663,
+      "logical_time_ms": 3663,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 220,
+      "callback_timestamp_ms": 26960,
+      "elapsed_ms": 3680,
+      "logical_time_ms": 3680,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 221,
+      "callback_timestamp_ms": 26977,
+      "elapsed_ms": 3697,
+      "logical_time_ms": 3697,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 222,
+      "callback_timestamp_ms": 26993,
+      "elapsed_ms": 3713,
+      "logical_time_ms": 3713,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 223,
+      "callback_timestamp_ms": 27010,
+      "elapsed_ms": 3730,
+      "logical_time_ms": 3730,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 224,
+      "callback_timestamp_ms": 27027,
+      "elapsed_ms": 3747,
+      "logical_time_ms": 3747,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 225,
+      "callback_timestamp_ms": 27043,
+      "elapsed_ms": 3763,
+      "logical_time_ms": 3763,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 226,
+      "callback_timestamp_ms": 27060,
+      "elapsed_ms": 3780,
+      "logical_time_ms": 3780,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 227,
+      "callback_timestamp_ms": 27076,
+      "elapsed_ms": 3796,
+      "logical_time_ms": 3796,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 228,
+      "callback_timestamp_ms": 27093,
+      "elapsed_ms": 3813,
+      "logical_time_ms": 3813,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 229,
+      "callback_timestamp_ms": 27109,
+      "elapsed_ms": 3829,
+      "logical_time_ms": 3829,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 230,
+      "callback_timestamp_ms": 27127,
+      "elapsed_ms": 3847,
+      "logical_time_ms": 3847,
+      "interval_ms": 18,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 231,
+      "callback_timestamp_ms": 27143,
+      "elapsed_ms": 3863,
+      "logical_time_ms": 3863,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 232,
+      "callback_timestamp_ms": 27159,
+      "elapsed_ms": 3879,
+      "logical_time_ms": 3879,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 233,
+      "callback_timestamp_ms": 27177,
+      "elapsed_ms": 3897,
+      "logical_time_ms": 3897,
+      "interval_ms": 18,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 234,
+      "callback_timestamp_ms": 27193,
+      "elapsed_ms": 3913,
+      "logical_time_ms": 3913,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 235,
+      "callback_timestamp_ms": 27210,
+      "elapsed_ms": 3930,
+      "logical_time_ms": 3930,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 236,
+      "callback_timestamp_ms": 27227,
+      "elapsed_ms": 3947,
+      "logical_time_ms": 3947,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 237,
+      "callback_timestamp_ms": 27243,
+      "elapsed_ms": 3963,
+      "logical_time_ms": 3963,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 238,
+      "callback_timestamp_ms": 27260,
+      "elapsed_ms": 3980,
+      "logical_time_ms": 3980,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 239,
+      "callback_timestamp_ms": 27277,
+      "elapsed_ms": 3997,
+      "logical_time_ms": 3997,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 240,
+      "callback_timestamp_ms": 27293,
+      "elapsed_ms": 4013,
+      "logical_time_ms": 4013,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 241,
+      "callback_timestamp_ms": 27310,
+      "elapsed_ms": 4030,
+      "logical_time_ms": 4030,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 242,
+      "callback_timestamp_ms": 27327,
+      "elapsed_ms": 4047,
+      "logical_time_ms": 4047,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 243,
+      "callback_timestamp_ms": 27343,
+      "elapsed_ms": 4063,
+      "logical_time_ms": 4063,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 244,
+      "callback_timestamp_ms": 27360,
+      "elapsed_ms": 4080,
+      "logical_time_ms": 4080,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 245,
+      "callback_timestamp_ms": 27376,
+      "elapsed_ms": 4096,
+      "logical_time_ms": 4096,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 246,
+      "callback_timestamp_ms": 27393,
+      "elapsed_ms": 4113,
+      "logical_time_ms": 4113,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 247,
+      "callback_timestamp_ms": 27410,
+      "elapsed_ms": 4130,
+      "logical_time_ms": 4130,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 248,
+      "callback_timestamp_ms": 27427,
+      "elapsed_ms": 4147,
+      "logical_time_ms": 4147,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 249,
+      "callback_timestamp_ms": 27443,
+      "elapsed_ms": 4163,
+      "logical_time_ms": 4163,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 250,
+      "callback_timestamp_ms": 27460,
+      "elapsed_ms": 4180,
+      "logical_time_ms": 4180,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 251,
+      "callback_timestamp_ms": 27477,
+      "elapsed_ms": 4197,
+      "logical_time_ms": 4197,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 252,
+      "callback_timestamp_ms": 27493,
+      "elapsed_ms": 4213,
+      "logical_time_ms": 4213,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 253,
+      "callback_timestamp_ms": 27510,
+      "elapsed_ms": 4230,
+      "logical_time_ms": 4230,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 254,
+      "callback_timestamp_ms": 27527,
+      "elapsed_ms": 4247,
+      "logical_time_ms": 4247,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 255,
+      "callback_timestamp_ms": 27543,
+      "elapsed_ms": 4263,
+      "logical_time_ms": 4263,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 256,
+      "callback_timestamp_ms": 27560,
+      "elapsed_ms": 4280,
+      "logical_time_ms": 4280,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 257,
+      "callback_timestamp_ms": 27577,
+      "elapsed_ms": 4297,
+      "logical_time_ms": 4297,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 258,
+      "callback_timestamp_ms": 27593,
+      "elapsed_ms": 4313,
+      "logical_time_ms": 4313,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 259,
+      "callback_timestamp_ms": 27610,
+      "elapsed_ms": 4330,
+      "logical_time_ms": 4330,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 260,
+      "callback_timestamp_ms": 27625,
+      "elapsed_ms": 4345,
+      "logical_time_ms": 4345,
+      "interval_ms": 15,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 261,
+      "callback_timestamp_ms": 27643,
+      "elapsed_ms": 4363,
+      "logical_time_ms": 4363,
+      "interval_ms": 18,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 262,
+      "callback_timestamp_ms": 27660,
+      "elapsed_ms": 4380,
+      "logical_time_ms": 4380,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 263,
+      "callback_timestamp_ms": 27676,
+      "elapsed_ms": 4396,
+      "logical_time_ms": 4396,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 264,
+      "callback_timestamp_ms": 27693,
+      "elapsed_ms": 4413,
+      "logical_time_ms": 4413,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 265,
+      "callback_timestamp_ms": 27709,
+      "elapsed_ms": 4429,
+      "logical_time_ms": 4429,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 266,
+      "callback_timestamp_ms": 27727,
+      "elapsed_ms": 4447,
+      "logical_time_ms": 4447,
+      "interval_ms": 18,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 267,
+      "callback_timestamp_ms": 27743,
+      "elapsed_ms": 4463,
+      "logical_time_ms": 4463,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 268,
+      "callback_timestamp_ms": 27760,
+      "elapsed_ms": 4480,
+      "logical_time_ms": 4480,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 269,
+      "callback_timestamp_ms": 27777,
+      "elapsed_ms": 4497,
+      "logical_time_ms": 4497,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 270,
+      "callback_timestamp_ms": 27793,
+      "elapsed_ms": 4513,
+      "logical_time_ms": 4513,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 271,
+      "callback_timestamp_ms": 27810,
+      "elapsed_ms": 4530,
+      "logical_time_ms": 4530,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 272,
+      "callback_timestamp_ms": 27827,
+      "elapsed_ms": 4547,
+      "logical_time_ms": 4547,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 273,
+      "callback_timestamp_ms": 27843,
+      "elapsed_ms": 4563,
+      "logical_time_ms": 4563,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 274,
+      "callback_timestamp_ms": 27860,
+      "elapsed_ms": 4580,
+      "logical_time_ms": 4580,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 275,
+      "callback_timestamp_ms": 27877,
+      "elapsed_ms": 4597,
+      "logical_time_ms": 4597,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 276,
+      "callback_timestamp_ms": 27893,
+      "elapsed_ms": 4613,
+      "logical_time_ms": 4613,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 277,
+      "callback_timestamp_ms": 27910,
+      "elapsed_ms": 4630,
+      "logical_time_ms": 4630,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 278,
+      "callback_timestamp_ms": 27927,
+      "elapsed_ms": 4647,
+      "logical_time_ms": 4647,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 279,
+      "callback_timestamp_ms": 27943,
+      "elapsed_ms": 4663,
+      "logical_time_ms": 4663,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 280,
+      "callback_timestamp_ms": 27960,
+      "elapsed_ms": 4680,
+      "logical_time_ms": 4680,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 281,
+      "callback_timestamp_ms": 27976,
+      "elapsed_ms": 4696,
+      "logical_time_ms": 4696,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 282,
+      "callback_timestamp_ms": 27993,
+      "elapsed_ms": 4713,
+      "logical_time_ms": 4713,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 283,
+      "callback_timestamp_ms": 28010,
+      "elapsed_ms": 4730,
+      "logical_time_ms": 4730,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 284,
+      "callback_timestamp_ms": 28026,
+      "elapsed_ms": 4746,
+      "logical_time_ms": 4746,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 285,
+      "callback_timestamp_ms": 28042,
+      "elapsed_ms": 4762,
+      "logical_time_ms": 4762,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 286,
+      "callback_timestamp_ms": 28060,
+      "elapsed_ms": 4780,
+      "logical_time_ms": 4780,
+      "interval_ms": 18,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 287,
+      "callback_timestamp_ms": 28077,
+      "elapsed_ms": 4797,
+      "logical_time_ms": 4797,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 288,
+      "callback_timestamp_ms": 28093,
+      "elapsed_ms": 4813,
+      "logical_time_ms": 4813,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 289,
+      "callback_timestamp_ms": 28110,
+      "elapsed_ms": 4830,
+      "logical_time_ms": 4830,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 290,
+      "callback_timestamp_ms": 28127,
+      "elapsed_ms": 4847,
+      "logical_time_ms": 4847,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 291,
+      "callback_timestamp_ms": 28143,
+      "elapsed_ms": 4863,
+      "logical_time_ms": 4863,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 292,
+      "callback_timestamp_ms": 28159,
+      "elapsed_ms": 4879,
+      "logical_time_ms": 4879,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 293,
+      "callback_timestamp_ms": 28177,
+      "elapsed_ms": 4897,
+      "logical_time_ms": 4897,
+      "interval_ms": 18,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 294,
+      "callback_timestamp_ms": 28193,
+      "elapsed_ms": 4913,
+      "logical_time_ms": 4913,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 295,
+      "callback_timestamp_ms": 28210,
+      "elapsed_ms": 4930,
+      "logical_time_ms": 4930,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 296,
+      "callback_timestamp_ms": 28226,
+      "elapsed_ms": 4946,
+      "logical_time_ms": 4946,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 297,
+      "callback_timestamp_ms": 28243,
+      "elapsed_ms": 4963,
+      "logical_time_ms": 4963,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 298,
+      "callback_timestamp_ms": 28260,
+      "elapsed_ms": 4980,
+      "logical_time_ms": 4980,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 299,
+      "callback_timestamp_ms": 28276,
+      "elapsed_ms": 4996,
+      "logical_time_ms": 4996,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 300,
+      "callback_timestamp_ms": 28293,
+      "elapsed_ms": 5013,
+      "logical_time_ms": 5013,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 301,
+      "callback_timestamp_ms": 28309,
+      "elapsed_ms": 5029,
+      "logical_time_ms": 5029,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 302,
+      "callback_timestamp_ms": 28327,
+      "elapsed_ms": 5047,
+      "logical_time_ms": 5047,
+      "interval_ms": 18,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 303,
+      "callback_timestamp_ms": 28343,
+      "elapsed_ms": 5063,
+      "logical_time_ms": 5063,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 304,
+      "callback_timestamp_ms": 28360,
+      "elapsed_ms": 5080,
+      "logical_time_ms": 5080,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 305,
+      "callback_timestamp_ms": 28377,
+      "elapsed_ms": 5097,
+      "logical_time_ms": 5097,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 306,
+      "callback_timestamp_ms": 28393,
+      "elapsed_ms": 5113,
+      "logical_time_ms": 5113,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 307,
+      "callback_timestamp_ms": 28410,
+      "elapsed_ms": 5130,
+      "logical_time_ms": 5130,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 308,
+      "callback_timestamp_ms": 28427,
+      "elapsed_ms": 5147,
+      "logical_time_ms": 5147,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 309,
+      "callback_timestamp_ms": 28443,
+      "elapsed_ms": 5163,
+      "logical_time_ms": 5163,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 310,
+      "callback_timestamp_ms": 28459,
+      "elapsed_ms": 5179,
+      "logical_time_ms": 5179,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 311,
+      "callback_timestamp_ms": 28476,
+      "elapsed_ms": 5196,
+      "logical_time_ms": 5196,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 312,
+      "callback_timestamp_ms": 28493,
+      "elapsed_ms": 5213,
+      "logical_time_ms": 5213,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 313,
+      "callback_timestamp_ms": 28510,
+      "elapsed_ms": 5230,
+      "logical_time_ms": 5230,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 314,
+      "callback_timestamp_ms": 28527,
+      "elapsed_ms": 5247,
+      "logical_time_ms": 5247,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 315,
+      "callback_timestamp_ms": 28543,
+      "elapsed_ms": 5263,
+      "logical_time_ms": 5263,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 316,
+      "callback_timestamp_ms": 28560,
+      "elapsed_ms": 5280,
+      "logical_time_ms": 5280,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 317,
+      "callback_timestamp_ms": 28577,
+      "elapsed_ms": 5297,
+      "logical_time_ms": 5297,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 318,
+      "callback_timestamp_ms": 28593,
+      "elapsed_ms": 5313,
+      "logical_time_ms": 5313,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 319,
+      "callback_timestamp_ms": 28610,
+      "elapsed_ms": 5330,
+      "logical_time_ms": 5330,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 320,
+      "callback_timestamp_ms": 28627,
+      "elapsed_ms": 5347,
+      "logical_time_ms": 5347,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 321,
+      "callback_timestamp_ms": 28643,
+      "elapsed_ms": 5363,
+      "logical_time_ms": 5363,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 322,
+      "callback_timestamp_ms": 28660,
+      "elapsed_ms": 5380,
+      "logical_time_ms": 5380,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 323,
+      "callback_timestamp_ms": 28677,
+      "elapsed_ms": 5397,
+      "logical_time_ms": 5397,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 324,
+      "callback_timestamp_ms": 28693,
+      "elapsed_ms": 5413,
+      "logical_time_ms": 5413,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 325,
+      "callback_timestamp_ms": 28710,
+      "elapsed_ms": 5430,
+      "logical_time_ms": 5430,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 326,
+      "callback_timestamp_ms": 28727,
+      "elapsed_ms": 5447,
+      "logical_time_ms": 5447,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 327,
+      "callback_timestamp_ms": 28743,
+      "elapsed_ms": 5463,
+      "logical_time_ms": 5463,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 328,
+      "callback_timestamp_ms": 28760,
+      "elapsed_ms": 5480,
+      "logical_time_ms": 5480,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 329,
+      "callback_timestamp_ms": 28777,
+      "elapsed_ms": 5497,
+      "logical_time_ms": 5497,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 330,
+      "callback_timestamp_ms": 28793,
+      "elapsed_ms": 5513,
+      "logical_time_ms": 5513,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 331,
+      "callback_timestamp_ms": 28810,
+      "elapsed_ms": 5530,
+      "logical_time_ms": 5530,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 332,
+      "callback_timestamp_ms": 28825,
+      "elapsed_ms": 5545,
+      "logical_time_ms": 5545,
+      "interval_ms": 15,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 333,
+      "callback_timestamp_ms": 28843,
+      "elapsed_ms": 5563,
+      "logical_time_ms": 5563,
+      "interval_ms": 18,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 334,
+      "callback_timestamp_ms": 28860,
+      "elapsed_ms": 5580,
+      "logical_time_ms": 5580,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 335,
+      "callback_timestamp_ms": 28877,
+      "elapsed_ms": 5597,
+      "logical_time_ms": 5597,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 336,
+      "callback_timestamp_ms": 28893,
+      "elapsed_ms": 5613,
+      "logical_time_ms": 5613,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 337,
+      "callback_timestamp_ms": 28910,
+      "elapsed_ms": 5630,
+      "logical_time_ms": 5630,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 338,
+      "callback_timestamp_ms": 28927,
+      "elapsed_ms": 5647,
+      "logical_time_ms": 5647,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 339,
+      "callback_timestamp_ms": 28943,
+      "elapsed_ms": 5663,
+      "logical_time_ms": 5663,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 340,
+      "callback_timestamp_ms": 28960,
+      "elapsed_ms": 5680,
+      "logical_time_ms": 5680,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 341,
+      "callback_timestamp_ms": 28977,
+      "elapsed_ms": 5697,
+      "logical_time_ms": 5697,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 342,
+      "callback_timestamp_ms": 28993,
+      "elapsed_ms": 5713,
+      "logical_time_ms": 5713,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 343,
+      "callback_timestamp_ms": 29010,
+      "elapsed_ms": 5730,
+      "logical_time_ms": 5730,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 344,
+      "callback_timestamp_ms": 29027,
+      "elapsed_ms": 5747,
+      "logical_time_ms": 5747,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 345,
+      "callback_timestamp_ms": 29043,
+      "elapsed_ms": 5763,
+      "logical_time_ms": 5763,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 346,
+      "callback_timestamp_ms": 29060,
+      "elapsed_ms": 5780,
+      "logical_time_ms": 5780,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 347,
+      "callback_timestamp_ms": 29077,
+      "elapsed_ms": 5797,
+      "logical_time_ms": 5797,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 348,
+      "callback_timestamp_ms": 29093,
+      "elapsed_ms": 5813,
+      "logical_time_ms": 5813,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 349,
+      "callback_timestamp_ms": 29110,
+      "elapsed_ms": 5830,
+      "logical_time_ms": 5830,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 350,
+      "callback_timestamp_ms": 29127,
+      "elapsed_ms": 5847,
+      "logical_time_ms": 5847,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 351,
+      "callback_timestamp_ms": 29143,
+      "elapsed_ms": 5863,
+      "logical_time_ms": 5863,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 352,
+      "callback_timestamp_ms": 29160,
+      "elapsed_ms": 5880,
+      "logical_time_ms": 5880,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 353,
+      "callback_timestamp_ms": 29177,
+      "elapsed_ms": 5897,
+      "logical_time_ms": 5897,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 354,
+      "callback_timestamp_ms": 29193,
+      "elapsed_ms": 5913,
+      "logical_time_ms": 5913,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 355,
+      "callback_timestamp_ms": 29210,
+      "elapsed_ms": 5930,
+      "logical_time_ms": 5930,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 356,
+      "callback_timestamp_ms": 29227,
+      "elapsed_ms": 5947,
+      "logical_time_ms": 5947,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 357,
+      "callback_timestamp_ms": 29243,
+      "elapsed_ms": 5963,
+      "logical_time_ms": 5963,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 358,
+      "callback_timestamp_ms": 29260,
+      "elapsed_ms": 5980,
+      "logical_time_ms": 5980,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 359,
+      "callback_timestamp_ms": 29277,
+      "elapsed_ms": 5997,
+      "logical_time_ms": 5997,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 360,
+      "callback_timestamp_ms": 29293,
+      "elapsed_ms": 6013,
+      "logical_time_ms": 6013,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 361,
+      "callback_timestamp_ms": 29310,
+      "elapsed_ms": 6030,
+      "logical_time_ms": 6030,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 362,
+      "callback_timestamp_ms": 29327,
+      "elapsed_ms": 6047,
+      "logical_time_ms": 6047,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 363,
+      "callback_timestamp_ms": 29343,
+      "elapsed_ms": 6063,
+      "logical_time_ms": 6063,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 364,
+      "callback_timestamp_ms": 29360,
+      "elapsed_ms": 6080,
+      "logical_time_ms": 6080,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 365,
+      "callback_timestamp_ms": 29376,
+      "elapsed_ms": 6096,
+      "logical_time_ms": 6096,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 366,
+      "callback_timestamp_ms": 29393,
+      "elapsed_ms": 6113,
+      "logical_time_ms": 6113,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 367,
+      "callback_timestamp_ms": 29410,
+      "elapsed_ms": 6130,
+      "logical_time_ms": 6130,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 368,
+      "callback_timestamp_ms": 29427,
+      "elapsed_ms": 6147,
+      "logical_time_ms": 6147,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 369,
+      "callback_timestamp_ms": 29443,
+      "elapsed_ms": 6163,
+      "logical_time_ms": 6163,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 370,
+      "callback_timestamp_ms": 29460,
+      "elapsed_ms": 6180,
+      "logical_time_ms": 6180,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 371,
+      "callback_timestamp_ms": 29477,
+      "elapsed_ms": 6197,
+      "logical_time_ms": 6197,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 372,
+      "callback_timestamp_ms": 29493,
+      "elapsed_ms": 6213,
+      "logical_time_ms": 6213,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 373,
+      "callback_timestamp_ms": 29510,
+      "elapsed_ms": 6230,
+      "logical_time_ms": 6230,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 374,
+      "callback_timestamp_ms": 29527,
+      "elapsed_ms": 6247,
+      "logical_time_ms": 6247,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 375,
+      "callback_timestamp_ms": 29543,
+      "elapsed_ms": 6263,
+      "logical_time_ms": 6263,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 376,
+      "callback_timestamp_ms": 29560,
+      "elapsed_ms": 6280,
+      "logical_time_ms": 6280,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 377,
+      "callback_timestamp_ms": 29577,
+      "elapsed_ms": 6297,
+      "logical_time_ms": 6297,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 378,
+      "callback_timestamp_ms": 29593,
+      "elapsed_ms": 6313,
+      "logical_time_ms": 6313,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 379,
+      "callback_timestamp_ms": 29610,
+      "elapsed_ms": 6330,
+      "logical_time_ms": 6330,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 380,
+      "callback_timestamp_ms": 29627,
+      "elapsed_ms": 6347,
+      "logical_time_ms": 6347,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 381,
+      "callback_timestamp_ms": 29643,
+      "elapsed_ms": 6363,
+      "logical_time_ms": 6363,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 382,
+      "callback_timestamp_ms": 29660,
+      "elapsed_ms": 6380,
+      "logical_time_ms": 6380,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 383,
+      "callback_timestamp_ms": 29676,
+      "elapsed_ms": 6396,
+      "logical_time_ms": 6396,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 384,
+      "callback_timestamp_ms": 29693,
+      "elapsed_ms": 6413,
+      "logical_time_ms": 6413,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 385,
+      "callback_timestamp_ms": 29710,
+      "elapsed_ms": 6430,
+      "logical_time_ms": 6430,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 386,
+      "callback_timestamp_ms": 29727,
+      "elapsed_ms": 6447,
+      "logical_time_ms": 6447,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 387,
+      "callback_timestamp_ms": 29743,
+      "elapsed_ms": 6463,
+      "logical_time_ms": 6463,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 388,
+      "callback_timestamp_ms": 29760,
+      "elapsed_ms": 6480,
+      "logical_time_ms": 6480,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 389,
+      "callback_timestamp_ms": 29777,
+      "elapsed_ms": 6497,
+      "logical_time_ms": 6497,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 390,
+      "callback_timestamp_ms": 29792,
+      "elapsed_ms": 6512,
+      "logical_time_ms": 6512,
+      "interval_ms": 15,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 391,
+      "callback_timestamp_ms": 29810,
+      "elapsed_ms": 6530,
+      "logical_time_ms": 6530,
+      "interval_ms": 18,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 392,
+      "callback_timestamp_ms": 29827,
+      "elapsed_ms": 6547,
+      "logical_time_ms": 6547,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 393,
+      "callback_timestamp_ms": 29843,
+      "elapsed_ms": 6563,
+      "logical_time_ms": 6563,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 394,
+      "callback_timestamp_ms": 29860,
+      "elapsed_ms": 6580,
+      "logical_time_ms": 6580,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 395,
+      "callback_timestamp_ms": 29877,
+      "elapsed_ms": 6597,
+      "logical_time_ms": 6597,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 396,
+      "callback_timestamp_ms": 29893,
+      "elapsed_ms": 6613,
+      "logical_time_ms": 6613,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 397,
+      "callback_timestamp_ms": 29910,
+      "elapsed_ms": 6630,
+      "logical_time_ms": 6630,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 398,
+      "callback_timestamp_ms": 29927,
+      "elapsed_ms": 6647,
+      "logical_time_ms": 6647,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 399,
+      "callback_timestamp_ms": 29943,
+      "elapsed_ms": 6663,
+      "logical_time_ms": 6663,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 400,
+      "callback_timestamp_ms": 29960,
+      "elapsed_ms": 6680,
+      "logical_time_ms": 6680,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 401,
+      "callback_timestamp_ms": 29977,
+      "elapsed_ms": 6697,
+      "logical_time_ms": 6697,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 402,
+      "callback_timestamp_ms": 29993,
+      "elapsed_ms": 6713,
+      "logical_time_ms": 6713,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 403,
+      "callback_timestamp_ms": 30010,
+      "elapsed_ms": 6730,
+      "logical_time_ms": 6730,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 404,
+      "callback_timestamp_ms": 30025,
+      "elapsed_ms": 6745,
+      "logical_time_ms": 6745,
+      "interval_ms": 15,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 405,
+      "callback_timestamp_ms": 30042,
+      "elapsed_ms": 6762,
+      "logical_time_ms": 6762,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 406,
+      "callback_timestamp_ms": 30060,
+      "elapsed_ms": 6780,
+      "logical_time_ms": 6780,
+      "interval_ms": 18,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 407,
+      "callback_timestamp_ms": 30077,
+      "elapsed_ms": 6797,
+      "logical_time_ms": 6797,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 408,
+      "callback_timestamp_ms": 30093,
+      "elapsed_ms": 6813,
+      "logical_time_ms": 6813,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 409,
+      "callback_timestamp_ms": 30110,
+      "elapsed_ms": 6830,
+      "logical_time_ms": 6830,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 410,
+      "callback_timestamp_ms": 30127,
+      "elapsed_ms": 6847,
+      "logical_time_ms": 6847,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 411,
+      "callback_timestamp_ms": 30143,
+      "elapsed_ms": 6863,
+      "logical_time_ms": 6863,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 412,
+      "callback_timestamp_ms": 30160,
+      "elapsed_ms": 6880,
+      "logical_time_ms": 6880,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 413,
+      "callback_timestamp_ms": 30177,
+      "elapsed_ms": 6897,
+      "logical_time_ms": 6897,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 414,
+      "callback_timestamp_ms": 30193,
+      "elapsed_ms": 6913,
+      "logical_time_ms": 6913,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 415,
+      "callback_timestamp_ms": 30210,
+      "elapsed_ms": 6930,
+      "logical_time_ms": 6930,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 416,
+      "callback_timestamp_ms": 30227,
+      "elapsed_ms": 6947,
+      "logical_time_ms": 6947,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 417,
+      "callback_timestamp_ms": 30243,
+      "elapsed_ms": 6963,
+      "logical_time_ms": 6963,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 418,
+      "callback_timestamp_ms": 30260,
+      "elapsed_ms": 6980,
+      "logical_time_ms": 6980,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 419,
+      "callback_timestamp_ms": 30277,
+      "elapsed_ms": 6997,
+      "logical_time_ms": 6997,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 420,
+      "callback_timestamp_ms": 30293,
+      "elapsed_ms": 7013,
+      "logical_time_ms": 7013,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 421,
+      "callback_timestamp_ms": 30310,
+      "elapsed_ms": 7030,
+      "logical_time_ms": 7030,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 422,
+      "callback_timestamp_ms": 30326,
+      "elapsed_ms": 7046,
+      "logical_time_ms": 7046,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 423,
+      "callback_timestamp_ms": 30343,
+      "elapsed_ms": 7063,
+      "logical_time_ms": 7063,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 424,
+      "callback_timestamp_ms": 30359,
+      "elapsed_ms": 7079,
+      "logical_time_ms": 7079,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 425,
+      "callback_timestamp_ms": 30377,
+      "elapsed_ms": 7097,
+      "logical_time_ms": 7097,
+      "interval_ms": 18,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 426,
+      "callback_timestamp_ms": 30393,
+      "elapsed_ms": 7113,
+      "logical_time_ms": 7113,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 427,
+      "callback_timestamp_ms": 30410,
+      "elapsed_ms": 7130,
+      "logical_time_ms": 7130,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 428,
+      "callback_timestamp_ms": 30427,
+      "elapsed_ms": 7147,
+      "logical_time_ms": 7147,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 429,
+      "callback_timestamp_ms": 30443,
+      "elapsed_ms": 7163,
+      "logical_time_ms": 7163,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 430,
+      "callback_timestamp_ms": 30459,
+      "elapsed_ms": 7179,
+      "logical_time_ms": 7179,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 431,
+      "callback_timestamp_ms": 30477,
+      "elapsed_ms": 7197,
+      "logical_time_ms": 7197,
+      "interval_ms": 18,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 432,
+      "callback_timestamp_ms": 30493,
+      "elapsed_ms": 7213,
+      "logical_time_ms": 7213,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 433,
+      "callback_timestamp_ms": 30510,
+      "elapsed_ms": 7230,
+      "logical_time_ms": 7230,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 434,
+      "callback_timestamp_ms": 30527,
+      "elapsed_ms": 7247,
+      "logical_time_ms": 7247,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 435,
+      "callback_timestamp_ms": 30543,
+      "elapsed_ms": 7263,
+      "logical_time_ms": 7263,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 436,
+      "callback_timestamp_ms": 30560,
+      "elapsed_ms": 7280,
+      "logical_time_ms": 7280,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 437,
+      "callback_timestamp_ms": 30577,
+      "elapsed_ms": 7297,
+      "logical_time_ms": 7297,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 438,
+      "callback_timestamp_ms": 30593,
+      "elapsed_ms": 7313,
+      "logical_time_ms": 7313,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 439,
+      "callback_timestamp_ms": 30610,
+      "elapsed_ms": 7330,
+      "logical_time_ms": 7330,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 440,
+      "callback_timestamp_ms": 30627,
+      "elapsed_ms": 7347,
+      "logical_time_ms": 7347,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 441,
+      "callback_timestamp_ms": 30643,
+      "elapsed_ms": 7363,
+      "logical_time_ms": 7363,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 442,
+      "callback_timestamp_ms": 30660,
+      "elapsed_ms": 7380,
+      "logical_time_ms": 7380,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 443,
+      "callback_timestamp_ms": 30677,
+      "elapsed_ms": 7397,
+      "logical_time_ms": 7397,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 444,
+      "callback_timestamp_ms": 30693,
+      "elapsed_ms": 7413,
+      "logical_time_ms": 7413,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 445,
+      "callback_timestamp_ms": 30710,
+      "elapsed_ms": 7430,
+      "logical_time_ms": 7430,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 446,
+      "callback_timestamp_ms": 30727,
+      "elapsed_ms": 7447,
+      "logical_time_ms": 7447,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 447,
+      "callback_timestamp_ms": 30743,
+      "elapsed_ms": 7463,
+      "logical_time_ms": 7463,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 448,
+      "callback_timestamp_ms": 30760,
+      "elapsed_ms": 7480,
+      "logical_time_ms": 7480,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 449,
+      "callback_timestamp_ms": 30777,
+      "elapsed_ms": 7497,
+      "logical_time_ms": 7497,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 450,
+      "callback_timestamp_ms": 30793,
+      "elapsed_ms": 7513,
+      "logical_time_ms": 7513,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 451,
+      "callback_timestamp_ms": 30810,
+      "elapsed_ms": 7530,
+      "logical_time_ms": 7530,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 452,
+      "callback_timestamp_ms": 30827,
+      "elapsed_ms": 7547,
+      "logical_time_ms": 7547,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 453,
+      "callback_timestamp_ms": 30843,
+      "elapsed_ms": 7563,
+      "logical_time_ms": 7563,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 454,
+      "callback_timestamp_ms": 30860,
+      "elapsed_ms": 7580,
+      "logical_time_ms": 7580,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 455,
+      "callback_timestamp_ms": 30877,
+      "elapsed_ms": 7597,
+      "logical_time_ms": 7597,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 456,
+      "callback_timestamp_ms": 30893,
+      "elapsed_ms": 7613,
+      "logical_time_ms": 7613,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 457,
+      "callback_timestamp_ms": 30910,
+      "elapsed_ms": 7630,
+      "logical_time_ms": 7630,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 458,
+      "callback_timestamp_ms": 30927,
+      "elapsed_ms": 7647,
+      "logical_time_ms": 7647,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 459,
+      "callback_timestamp_ms": 30943,
+      "elapsed_ms": 7663,
+      "logical_time_ms": 7663,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 460,
+      "callback_timestamp_ms": 30960,
+      "elapsed_ms": 7680,
+      "logical_time_ms": 7680,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 461,
+      "callback_timestamp_ms": 30977,
+      "elapsed_ms": 7697,
+      "logical_time_ms": 7697,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 462,
+      "callback_timestamp_ms": 30993,
+      "elapsed_ms": 7713,
+      "logical_time_ms": 7713,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 463,
+      "callback_timestamp_ms": 31010,
+      "elapsed_ms": 7730,
+      "logical_time_ms": 7730,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 464,
+      "callback_timestamp_ms": 31027,
+      "elapsed_ms": 7747,
+      "logical_time_ms": 7747,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 465,
+      "callback_timestamp_ms": 31043,
+      "elapsed_ms": 7763,
+      "logical_time_ms": 7763,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 466,
+      "callback_timestamp_ms": 31060,
+      "elapsed_ms": 7780,
+      "logical_time_ms": 7780,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 467,
+      "callback_timestamp_ms": 31077,
+      "elapsed_ms": 7797,
+      "logical_time_ms": 7797,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 468,
+      "callback_timestamp_ms": 31093,
+      "elapsed_ms": 7813,
+      "logical_time_ms": 7813,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 469,
+      "callback_timestamp_ms": 31109,
+      "elapsed_ms": 7829,
+      "logical_time_ms": 7829,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 470,
+      "callback_timestamp_ms": 31127,
+      "elapsed_ms": 7847,
+      "logical_time_ms": 7847,
+      "interval_ms": 18,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 471,
+      "callback_timestamp_ms": 31143,
+      "elapsed_ms": 7863,
+      "logical_time_ms": 7863,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 472,
+      "callback_timestamp_ms": 31160,
+      "elapsed_ms": 7880,
+      "logical_time_ms": 7880,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 473,
+      "callback_timestamp_ms": 31177,
+      "elapsed_ms": 7897,
+      "logical_time_ms": 7897,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 474,
+      "callback_timestamp_ms": 31193,
+      "elapsed_ms": 7913,
+      "logical_time_ms": 7913,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 475,
+      "callback_timestamp_ms": 31209,
+      "elapsed_ms": 7929,
+      "logical_time_ms": 7929,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 476,
+      "callback_timestamp_ms": 31225,
+      "elapsed_ms": 7945,
+      "logical_time_ms": 7945,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 477,
+      "callback_timestamp_ms": 31243,
+      "elapsed_ms": 7963,
+      "logical_time_ms": 7963,
+      "interval_ms": 18,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 478,
+      "callback_timestamp_ms": 31260,
+      "elapsed_ms": 7980,
+      "logical_time_ms": 7980,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 479,
+      "callback_timestamp_ms": 31277,
+      "elapsed_ms": 7997,
+      "logical_time_ms": 7997,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 480,
+      "callback_timestamp_ms": 31293,
+      "elapsed_ms": 8013,
+      "logical_time_ms": 8013,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 481,
+      "callback_timestamp_ms": 31310,
+      "elapsed_ms": 8030,
+      "logical_time_ms": 8030,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 482,
+      "callback_timestamp_ms": 31327,
+      "elapsed_ms": 8047,
+      "logical_time_ms": 8047,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 483,
+      "callback_timestamp_ms": 31343,
+      "elapsed_ms": 8063,
+      "logical_time_ms": 8063,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 484,
+      "callback_timestamp_ms": 31360,
+      "elapsed_ms": 8080,
+      "logical_time_ms": 8080,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 485,
+      "callback_timestamp_ms": 31377,
+      "elapsed_ms": 8097,
+      "logical_time_ms": 8097,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 486,
+      "callback_timestamp_ms": 31393,
+      "elapsed_ms": 8113,
+      "logical_time_ms": 8113,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 487,
+      "callback_timestamp_ms": 31410,
+      "elapsed_ms": 8130,
+      "logical_time_ms": 8130,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 488,
+      "callback_timestamp_ms": 31427,
+      "elapsed_ms": 8147,
+      "logical_time_ms": 8147,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 489,
+      "callback_timestamp_ms": 31442,
+      "elapsed_ms": 8162,
+      "logical_time_ms": 8162,
+      "interval_ms": 15,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 490,
+      "callback_timestamp_ms": 31460,
+      "elapsed_ms": 8180,
+      "logical_time_ms": 8180,
+      "interval_ms": 18,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 491,
+      "callback_timestamp_ms": 31476,
+      "elapsed_ms": 8196,
+      "logical_time_ms": 8196,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 492,
+      "callback_timestamp_ms": 31492,
+      "elapsed_ms": 8212,
+      "logical_time_ms": 8212,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 493,
+      "callback_timestamp_ms": 31510,
+      "elapsed_ms": 8230,
+      "logical_time_ms": 8230,
+      "interval_ms": 18,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 494,
+      "callback_timestamp_ms": 31526,
+      "elapsed_ms": 8246,
+      "logical_time_ms": 8246,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 495,
+      "callback_timestamp_ms": 31543,
+      "elapsed_ms": 8263,
+      "logical_time_ms": 8263,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 496,
+      "callback_timestamp_ms": 31559,
+      "elapsed_ms": 8279,
+      "logical_time_ms": 8279,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 497,
+      "callback_timestamp_ms": 31576,
+      "elapsed_ms": 8296,
+      "logical_time_ms": 8296,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 498,
+      "callback_timestamp_ms": 31593,
+      "elapsed_ms": 8313,
+      "logical_time_ms": 8313,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 499,
+      "callback_timestamp_ms": 31610,
+      "elapsed_ms": 8330,
+      "logical_time_ms": 8330,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 500,
+      "callback_timestamp_ms": 31627,
+      "elapsed_ms": 8347,
+      "logical_time_ms": 8347,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 501,
+      "callback_timestamp_ms": 31643,
+      "elapsed_ms": 8363,
+      "logical_time_ms": 8363,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 502,
+      "callback_timestamp_ms": 31660,
+      "elapsed_ms": 8380,
+      "logical_time_ms": 8380,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 503,
+      "callback_timestamp_ms": 31677,
+      "elapsed_ms": 8397,
+      "logical_time_ms": 8397,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 504,
+      "callback_timestamp_ms": 31693,
+      "elapsed_ms": 8413,
+      "logical_time_ms": 8413,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 505,
+      "callback_timestamp_ms": 31710,
+      "elapsed_ms": 8430,
+      "logical_time_ms": 8430,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 506,
+      "callback_timestamp_ms": 31727,
+      "elapsed_ms": 8447,
+      "logical_time_ms": 8447,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 507,
+      "callback_timestamp_ms": 31743,
+      "elapsed_ms": 8463,
+      "logical_time_ms": 8463,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 508,
+      "callback_timestamp_ms": 31760,
+      "elapsed_ms": 8480,
+      "logical_time_ms": 8480,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 509,
+      "callback_timestamp_ms": 31777,
+      "elapsed_ms": 8497,
+      "logical_time_ms": 8497,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 510,
+      "callback_timestamp_ms": 31793,
+      "elapsed_ms": 8513,
+      "logical_time_ms": 8513,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 511,
+      "callback_timestamp_ms": 31810,
+      "elapsed_ms": 8530,
+      "logical_time_ms": 8530,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 512,
+      "callback_timestamp_ms": 31827,
+      "elapsed_ms": 8547,
+      "logical_time_ms": 8547,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 513,
+      "callback_timestamp_ms": 31843,
+      "elapsed_ms": 8563,
+      "logical_time_ms": 8563,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 514,
+      "callback_timestamp_ms": 31860,
+      "elapsed_ms": 8580,
+      "logical_time_ms": 8580,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 515,
+      "callback_timestamp_ms": 31877,
+      "elapsed_ms": 8597,
+      "logical_time_ms": 8597,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 516,
+      "callback_timestamp_ms": 31893,
+      "elapsed_ms": 8613,
+      "logical_time_ms": 8613,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 517,
+      "callback_timestamp_ms": 31910,
+      "elapsed_ms": 8630,
+      "logical_time_ms": 8630,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 518,
+      "callback_timestamp_ms": 31927,
+      "elapsed_ms": 8647,
+      "logical_time_ms": 8647,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 519,
+      "callback_timestamp_ms": 31943,
+      "elapsed_ms": 8663,
+      "logical_time_ms": 8663,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 520,
+      "callback_timestamp_ms": 31960,
+      "elapsed_ms": 8680,
+      "logical_time_ms": 8680,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 521,
+      "callback_timestamp_ms": 31977,
+      "elapsed_ms": 8697,
+      "logical_time_ms": 8697,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 522,
+      "callback_timestamp_ms": 31993,
+      "elapsed_ms": 8713,
+      "logical_time_ms": 8713,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 523,
+      "callback_timestamp_ms": 32010,
+      "elapsed_ms": 8730,
+      "logical_time_ms": 8730,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 524,
+      "callback_timestamp_ms": 32027,
+      "elapsed_ms": 8747,
+      "logical_time_ms": 8747,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 525,
+      "callback_timestamp_ms": 32043,
+      "elapsed_ms": 8763,
+      "logical_time_ms": 8763,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 526,
+      "callback_timestamp_ms": 32060,
+      "elapsed_ms": 8780,
+      "logical_time_ms": 8780,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 527,
+      "callback_timestamp_ms": 32077,
+      "elapsed_ms": 8797,
+      "logical_time_ms": 8797,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 528,
+      "callback_timestamp_ms": 32093,
+      "elapsed_ms": 8813,
+      "logical_time_ms": 8813,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 529,
+      "callback_timestamp_ms": 32110,
+      "elapsed_ms": 8830,
+      "logical_time_ms": 8830,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 530,
+      "callback_timestamp_ms": 32127,
+      "elapsed_ms": 8847,
+      "logical_time_ms": 8847,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 531,
+      "callback_timestamp_ms": 32143,
+      "elapsed_ms": 8863,
+      "logical_time_ms": 8863,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 532,
+      "callback_timestamp_ms": 32160,
+      "elapsed_ms": 8880,
+      "logical_time_ms": 8880,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 533,
+      "callback_timestamp_ms": 32177,
+      "elapsed_ms": 8897,
+      "logical_time_ms": 8897,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 534,
+      "callback_timestamp_ms": 32193,
+      "elapsed_ms": 8913,
+      "logical_time_ms": 8913,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 535,
+      "callback_timestamp_ms": 32210,
+      "elapsed_ms": 8930,
+      "logical_time_ms": 8930,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 536,
+      "callback_timestamp_ms": 32227,
+      "elapsed_ms": 8947,
+      "logical_time_ms": 8947,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 537,
+      "callback_timestamp_ms": 32243,
+      "elapsed_ms": 8963,
+      "logical_time_ms": 8963,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 538,
+      "callback_timestamp_ms": 32260,
+      "elapsed_ms": 8980,
+      "logical_time_ms": 8980,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 539,
+      "callback_timestamp_ms": 32277,
+      "elapsed_ms": 8997,
+      "logical_time_ms": 8997,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 540,
+      "callback_timestamp_ms": 32293,
+      "elapsed_ms": 9013,
+      "logical_time_ms": 9013,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 541,
+      "callback_timestamp_ms": 32310,
+      "elapsed_ms": 9030,
+      "logical_time_ms": 9030,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 542,
+      "callback_timestamp_ms": 32327,
+      "elapsed_ms": 9047,
+      "logical_time_ms": 9047,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 543,
+      "callback_timestamp_ms": 32343,
+      "elapsed_ms": 9063,
+      "logical_time_ms": 9063,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 544,
+      "callback_timestamp_ms": 32360,
+      "elapsed_ms": 9080,
+      "logical_time_ms": 9080,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 545,
+      "callback_timestamp_ms": 32376,
+      "elapsed_ms": 9096,
+      "logical_time_ms": 9096,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 546,
+      "callback_timestamp_ms": 32393,
+      "elapsed_ms": 9113,
+      "logical_time_ms": 9113,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 547,
+      "callback_timestamp_ms": 32410,
+      "elapsed_ms": 9130,
+      "logical_time_ms": 9130,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 548,
+      "callback_timestamp_ms": 32427,
+      "elapsed_ms": 9147,
+      "logical_time_ms": 9147,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 549,
+      "callback_timestamp_ms": 32443,
+      "elapsed_ms": 9163,
+      "logical_time_ms": 9163,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 550,
+      "callback_timestamp_ms": 32459,
+      "elapsed_ms": 9179,
+      "logical_time_ms": 9179,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 551,
+      "callback_timestamp_ms": 32477,
+      "elapsed_ms": 9197,
+      "logical_time_ms": 9197,
+      "interval_ms": 18,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 552,
+      "callback_timestamp_ms": 32493,
+      "elapsed_ms": 9213,
+      "logical_time_ms": 9213,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 553,
+      "callback_timestamp_ms": 32510,
+      "elapsed_ms": 9230,
+      "logical_time_ms": 9230,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 554,
+      "callback_timestamp_ms": 32527,
+      "elapsed_ms": 9247,
+      "logical_time_ms": 9247,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 555,
+      "callback_timestamp_ms": 32543,
+      "elapsed_ms": 9263,
+      "logical_time_ms": 9263,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 556,
+      "callback_timestamp_ms": 32560,
+      "elapsed_ms": 9280,
+      "logical_time_ms": 9280,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 557,
+      "callback_timestamp_ms": 32577,
+      "elapsed_ms": 9297,
+      "logical_time_ms": 9297,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 558,
+      "callback_timestamp_ms": 32593,
+      "elapsed_ms": 9313,
+      "logical_time_ms": 9313,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 559,
+      "callback_timestamp_ms": 32610,
+      "elapsed_ms": 9330,
+      "logical_time_ms": 9330,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 560,
+      "callback_timestamp_ms": 32627,
+      "elapsed_ms": 9347,
+      "logical_time_ms": 9347,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 561,
+      "callback_timestamp_ms": 32643,
+      "elapsed_ms": 9363,
+      "logical_time_ms": 9363,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 562,
+      "callback_timestamp_ms": 32660,
+      "elapsed_ms": 9380,
+      "logical_time_ms": 9380,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 563,
+      "callback_timestamp_ms": 32676,
+      "elapsed_ms": 9396,
+      "logical_time_ms": 9396,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 564,
+      "callback_timestamp_ms": 32693,
+      "elapsed_ms": 9413,
+      "logical_time_ms": 9413,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 565,
+      "callback_timestamp_ms": 32710,
+      "elapsed_ms": 9430,
+      "logical_time_ms": 9430,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 566,
+      "callback_timestamp_ms": 32727,
+      "elapsed_ms": 9447,
+      "logical_time_ms": 9447,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 567,
+      "callback_timestamp_ms": 32743,
+      "elapsed_ms": 9463,
+      "logical_time_ms": 9463,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 568,
+      "callback_timestamp_ms": 32760,
+      "elapsed_ms": 9480,
+      "logical_time_ms": 9480,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 569,
+      "callback_timestamp_ms": 32777,
+      "elapsed_ms": 9497,
+      "logical_time_ms": 9497,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 570,
+      "callback_timestamp_ms": 32793,
+      "elapsed_ms": 9513,
+      "logical_time_ms": 9513,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 571,
+      "callback_timestamp_ms": 32810,
+      "elapsed_ms": 9530,
+      "logical_time_ms": 9530,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 572,
+      "callback_timestamp_ms": 32827,
+      "elapsed_ms": 9547,
+      "logical_time_ms": 9547,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 573,
+      "callback_timestamp_ms": 32843,
+      "elapsed_ms": 9563,
+      "logical_time_ms": 9563,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 574,
+      "callback_timestamp_ms": 32860,
+      "elapsed_ms": 9580,
+      "logical_time_ms": 9580,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 575,
+      "callback_timestamp_ms": 32876,
+      "elapsed_ms": 9596,
+      "logical_time_ms": 9596,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 576,
+      "callback_timestamp_ms": 32893,
+      "elapsed_ms": 9613,
+      "logical_time_ms": 9613,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 577,
+      "callback_timestamp_ms": 32910,
+      "elapsed_ms": 9630,
+      "logical_time_ms": 9630,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 578,
+      "callback_timestamp_ms": 32927,
+      "elapsed_ms": 9647,
+      "logical_time_ms": 9647,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 579,
+      "callback_timestamp_ms": 32943,
+      "elapsed_ms": 9663,
+      "logical_time_ms": 9663,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 580,
+      "callback_timestamp_ms": 32960,
+      "elapsed_ms": 9680,
+      "logical_time_ms": 9680,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 581,
+      "callback_timestamp_ms": 32977,
+      "elapsed_ms": 9697,
+      "logical_time_ms": 9697,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 582,
+      "callback_timestamp_ms": 32993,
+      "elapsed_ms": 9713,
+      "logical_time_ms": 9713,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 583,
+      "callback_timestamp_ms": 33010,
+      "elapsed_ms": 9730,
+      "logical_time_ms": 9730,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 584,
+      "callback_timestamp_ms": 33027,
+      "elapsed_ms": 9747,
+      "logical_time_ms": 9747,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 585,
+      "callback_timestamp_ms": 33043,
+      "elapsed_ms": 9763,
+      "logical_time_ms": 9763,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 586,
+      "callback_timestamp_ms": 33059,
+      "elapsed_ms": 9779,
+      "logical_time_ms": 9779,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 587,
+      "callback_timestamp_ms": 33076,
+      "elapsed_ms": 9796,
+      "logical_time_ms": 9796,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 588,
+      "callback_timestamp_ms": 33093,
+      "elapsed_ms": 9813,
+      "logical_time_ms": 9813,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 589,
+      "callback_timestamp_ms": 33109,
+      "elapsed_ms": 9829,
+      "logical_time_ms": 9829,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 590,
+      "callback_timestamp_ms": 33126,
+      "elapsed_ms": 9846,
+      "logical_time_ms": 9846,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 591,
+      "callback_timestamp_ms": 33143,
+      "elapsed_ms": 9863,
+      "logical_time_ms": 9863,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 592,
+      "callback_timestamp_ms": 33160,
+      "elapsed_ms": 9880,
+      "logical_time_ms": 9880,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 593,
+      "callback_timestamp_ms": 33177,
+      "elapsed_ms": 9897,
+      "logical_time_ms": 9897,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 594,
+      "callback_timestamp_ms": 33193,
+      "elapsed_ms": 9913,
+      "logical_time_ms": 9913,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 595,
+      "callback_timestamp_ms": 33210,
+      "elapsed_ms": 9930,
+      "logical_time_ms": 9930,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 596,
+      "callback_timestamp_ms": 33226,
+      "elapsed_ms": 9946,
+      "logical_time_ms": 9946,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 597,
+      "callback_timestamp_ms": 33243,
+      "elapsed_ms": 9963,
+      "logical_time_ms": 9963,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 598,
+      "callback_timestamp_ms": 33260,
+      "elapsed_ms": 9980,
+      "logical_time_ms": 9980,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 599,
+      "callback_timestamp_ms": 33277,
+      "elapsed_ms": 9997,
+      "logical_time_ms": 9997,
+      "interval_ms": 17,
+      "phase": "post-initial"
+    },
+    {
+      "run_id": "402a2ee9-091b-4ed6-bf2a-2e33f8e9de92",
+      "frame_index": 600,
+      "callback_timestamp_ms": 33293,
+      "elapsed_ms": 10013,
+      "logical_time_ms": 10000,
+      "interval_ms": 16,
+      "phase": "post-initial"
+    }
+  ],
+  "summary": {
+    "all": {
+      "count": 600,
+      "median_ms": 17,
+      "p95_ms": 18,
+      "min_ms": 12,
+      "max_ms": 34
+    },
+    "early": {
+      "count": 119,
+      "median_ms": 17,
+      "p95_ms": 18,
+      "min_ms": 12,
+      "max_ms": 34
+    },
+    "post_initial": {
+      "count": 481,
+      "median_ms": 17,
+      "p95_ms": 18,
+      "min_ms": 15,
+      "max_ms": 18
+    }
+  }
+}
