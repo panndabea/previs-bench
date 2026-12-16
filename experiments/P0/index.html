@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>P0 — Three.js development check</title>
+<link rel="stylesheet" href="../../site/style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js"}}</script>
+</head><body><main class="article">
+<a href="../../index.html#experiment">← Research notebook</a>
+<p class="eyebrow">P0 / DEVELOPMENT CHECK / 16 DECEMBER 2026</p>
+<h1>The Little Lamp — Three.js</h1>
+<p>Inspect a real Three.js scene and run the prescribed state checks. The five literal oracle targets and four histories are unchanged. This page is for development only; no timing or official pilot data are collected.</p>
+<figure class="demo"><canvas id="stage" width="960" height="540" style="width:100%;height:auto;display:block" aria-label="Three.js view of the cube, stage and point light"></canvas>
+<label for="time">Timeline (0–10 seconds)</label><input id="time" type="range" min="0" max="10000" step="10" value="0" disabled>
+<p><output id="current">Not initialized</output></p>
+<button id="run" disabled>Run 25 state checks</button>
+<p id="status" role="status">Loading pinned Three.js r180…</p>
+<figcaption>One fixed camera and one point light. Only actor world X and actual light intensity are tested. Rendering is not part of the state-check loop.</figcaption></figure>
+<h2>Development report</h2><pre id="result" style="white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px">No checks run.</pre>
+<p>See the <a href="https://github.com/panndabea/previs-bench/blob/main/experiments/P0/measurement-contract.md">measurement contract</a> and <a href="https://github.com/panndabea/previs-bench/tree/main/experiments/P0">source code</a>. A network connection to the pinned CDN is needed for this dry run.</p>
+<noscript>JavaScript is required for this development check.</noscript>
+</main><script type="module" src="./browser-check.mjs"></script></body></html>
