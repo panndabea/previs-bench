@@ -1,0 +1,232 @@
+{
+  "kind": "development-dry-run",
+  "threeRevision": "180",
+  "rendererAvailable": true,
+  "renderError": null,
+  "cases": [
+    {
+      "history": "H01",
+      "targetMs": 0,
+      "expectedX": 0,
+      "observedX": 0,
+      "expectedIntensity": 0,
+      "observedIntensity": 0,
+      "pass": true,
+      "error": null
+    },
+    {
+      "history": "H02",
+      "targetMs": 0,
+      "expectedX": 0,
+      "observedX": 0,
+      "expectedIntensity": 0,
+      "observedIntensity": 0,
+      "pass": true,
+      "error": null
+    },
+    {
+      "history": "H03",
+      "targetMs": 0,
+      "expectedX": 0,
+      "observedX": 0,
+      "expectedIntensity": 0,
+      "observedIntensity": 0,
+      "pass": true,
+      "error": null
+    },
+    {
+      "history": "H04",
+      "targetMs": 0,
+      "expectedX": 0,
+      "observedX": 0,
+      "expectedIntensity": 0,
+      "observedIntensity": 0,
+      "pass": true,
+      "error": null
+    },
+    {
+      "history": "H01",
+      "targetMs": 4990,
+      "expectedX": 4.99,
+      "observedX": 4.99,
+      "expectedIntensity": 0,
+      "observedIntensity": 0,
+      "pass": true,
+      "error": null
+    },
+    {
+      "history": "H02",
+      "targetMs": 4990,
+      "expectedX": 4.99,
+      "observedX": 4.99,
+      "expectedIntensity": 0,
+      "observedIntensity": 0,
+      "pass": true,
+      "error": null
+    },
+    {
+      "history": "H03",
+      "targetMs": 4990,
+      "expectedX": 4.99,
+      "observedX": 4.99,
+      "expectedIntensity": 0,
+      "observedIntensity": 0,
+      "pass": true,
+      "error": null
+    },
+    {
+      "history": "H04",
+      "targetMs": 4990,
+      "expectedX": 4.99,
+      "observedX": 4.99,
+      "expectedIntensity": 0,
+      "observedIntensity": 0,
+      "pass": true,
+      "error": null
+    },
+    {
+      "history": "H01",
+      "targetMs": 5000,
+      "expectedX": 5,
+      "observedX": 5,
+      "expectedIntensity": 1,
+      "observedIntensity": 1,
+      "pass": true,
+      "error": null
+    },
+    {
+      "history": "H02",
+      "targetMs": 5000,
+      "expectedX": 5,
+      "observedX": 5,
+      "expectedIntensity": 1,
+      "observedIntensity": 1,
+      "pass": true,
+      "error": null
+    },
+    {
+      "history": "H03",
+      "targetMs": 5000,
+      "expectedX": 5,
+      "observedX": 5,
+      "expectedIntensity": 1,
+      "observedIntensity": 1,
+      "pass": true,
+      "error": null
+    },
+    {
+      "history": "H04",
+      "targetMs": 5000,
+      "expectedX": 5,
+      "observedX": 5,
+      "expectedIntensity": 1,
+      "observedIntensity": 1,
+      "pass": true,
+      "error": null
+    },
+    {
+      "history": "H01",
+      "targetMs": 5010,
+      "expectedX": 5.01,
+      "observedX": 5.01,
+      "expectedIntensity": 1,
+      "observedIntensity": 1,
+      "pass": true,
+      "error": null
+    },
+    {
+      "history": "H02",
+      "targetMs": 5010,
+      "expectedX": 5.01,
+      "observedX": 5.01,
+      "expectedIntensity": 1,
+      "observedIntensity": 1,
+      "pass": true,
+      "error": null
+    },
+    {
+      "history": "H03",
+      "targetMs": 5010,
+      "expectedX": 5.01,
+      "observedX": 5.01,
+      "expectedIntensity": 1,
+      "observedIntensity": 1,
+      "pass": true,
+      "error": null
+    },
+    {
+      "history": "H04",
+      "targetMs": 5010,
+      "expectedX": 5.01,
+      "observedX": 5.01,
+      "expectedIntensity": 1,
+      "observedIntensity": 1,
+      "pass": true,
+      "error": null
+    },
+    {
+      "history": "H01",
+      "targetMs": 10000,
+      "expectedX": 10,
+      "observedX": 10,
+      "expectedIntensity": 1,
+      "observedIntensity": 1,
+      "pass": true,
+      "error": null
+    },
+    {
+      "history": "H02",
+      "targetMs": 10000,
+      "expectedX": 10,
+      "observedX": 10,
+      "expectedIntensity": 1,
+      "observedIntensity": 1,
+      "pass": true,
+      "error": null
+    },
+    {
+      "history": "H03",
+      "targetMs": 10000,
+      "expectedX": 10,
+      "observedX": 10,
+      "expectedIntensity": 1,
+      "observedIntensity": 1,
+      "pass": true,
+      "error": null
+    },
+    {
+      "history": "H04",
+      "targetMs": 10000,
+      "expectedX": 10,
+      "observedX": 10,
+      "expectedIntensity": 1,
+      "observedIntensity": 1,
+      "pass": true,
+      "error": null
+    }
+  ],
+  "agreements": [
+    {
+      "targetMs": 0,
+      "pass": true
+    },
+    {
+      "targetMs": 4990,
+      "pass": true
+    },
+    {
+      "targetMs": 5000,
+      "pass": true
+    },
+    {
+      "targetMs": 5010,
+      "pass": true
+    },
+    {
+      "targetMs": 10000,
+      "pass": true
+    }
+  ],
+  "oraclePassed": 20,
+  "historyPassed": 5
+}
