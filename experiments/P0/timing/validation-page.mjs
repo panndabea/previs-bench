@@ -1,0 +1,4 @@
+import {validateReport} from "./validator.mjs";
+import {oracle} from "../oracle.mjs";
+const file=document.getElementById("file"),status=document.getElementById("status"),output=document.getElementById("result");
+let generation=0;file.addEventListener("change",async()=>{const token=++generation;output.textContent="";const selected=file.files[0];if(!selected){status.textContent="No file selected.";return;}try{if(selected.size>20*1024*1024)throw Error("Report exceeds the 20 MiB development page limit; use the CLI.");const result=validateReport(JSON.parse(await selected.text()),oracle);if(token!==generation)return;status.textContent=result.valid?(result.completedDevelopmentRun?"Consistent completed development run — not pilot authorization.":"Consistent but incomplete development run."):"Inconsistent or unsupported report.";output.textContent=JSON.stringify(result,null,2);}catch(e){if(token!==generation)return;status.textContent="Cannot validate: "+String(e);}});
